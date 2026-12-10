@@ -1,0 +1,41 @@
+{
+  "round": 3,
+  "date": "2026-12-08",
+  "scope": "小样本与冻结前测试（未执行 8 月全量）",
+  "suites": [
+    {
+      "name": "p0_regression",
+      "cmd": "python -B tools/p0_regression.py",
+      "total": 10,
+      "passed": 10,
+      "status": "pass"
+    },
+    {
+      "name": "d_integration_tests",
+      "cmd": "python tools/d_integration_tests.py",
+      "total": 43,
+      "passed": 43,
+      "status": "pass"
+    },
+    {
+      "name": "_e2e_d_scheme",
+      "cmd": "python tools/_e2e_d_scheme.py",
+      "status": "pass"
+    },
+    {
+      "name": "mini_formal_entry",
+      "cmd": "python run.py --test work/_e2e/data --out work/_e2e/round3",
+      "deltas": 9,
+      "validation_all_passed": true,
+      "run_status": "completed_and_validated",
+      "exit_code": 0,
+      "status": "pass"
+    }
+  ],
+  "notes": [
+    "真实 Forecaster 促成拼车案例存在（profit>0，实装不含预测量）",
+    "B 端评价口径：80=50+30 与预测 80 对齐，误差 0",
+    "校验失败→非零退出；run_status.json 唯一成功态 completed_and_validated",
+    "未执行 8 月全量，results/final 留给后续正式运行"
+  ]
+}

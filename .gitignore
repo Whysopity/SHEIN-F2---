@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.vscode/
+*.zip
+*.7z
+alloc_pool_*.csv
+forecast.csv
+forecast_eval.csv
+forecast_dt160_180.csv
+work/
+runs/
+F2_最终提交/

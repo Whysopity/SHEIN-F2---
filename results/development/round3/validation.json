@@ -1,0 +1,106 @@
+{
+  "scheme": "D_pred",
+  "run_time": "2026-12-08 22:37:55.747919",
+  "all_passed": true,
+  "files": [
+    {
+      "file": "alloc_pool_dt020.csv",
+      "delta_t": 20,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 3600.0,
+      "trips": 36,
+      "tail_trips": 36,
+      "avg_load_rate": 0.0972,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt040.csv",
+      "delta_t": 40,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 2400.0,
+      "trips": 24,
+      "tail_trips": 24,
+      "avg_load_rate": 0.1458,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt060.csv",
+      "delta_t": 60,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 1200.0,
+      "trips": 12,
+      "tail_trips": 12,
+      "avg_load_rate": 0.2917,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt080.csv",
+      "delta_t": 80,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 1200.0,
+      "trips": 12,
+      "tail_trips": 12,
+      "avg_load_rate": 0.2917,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt100.csv",
+      "delta_t": 100,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 1200.0,
+      "trips": 12,
+      "tail_trips": 12,
+      "avg_load_rate": 0.2917,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt120.csv",
+      "delta_t": 120,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 1200.0,
+      "trips": 12,
+      "tail_trips": 12,
+      "avg_load_rate": 0.2917,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt140.csv",
+      "delta_t": 140,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 1200.0,
+      "trips": 12,
+      "tail_trips": 12,
+      "avg_load_rate": 0.2917,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt160.csv",
+      "delta_t": 160,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 1200.0,
+      "trips": 12,
+      "tail_trips": 12,
+      "avg_load_rate": 0.2917,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt180.csv",
+      "delta_t": 180,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 1200.0,
+      "trips": 12,
+      "tail_trips": 12,
+      "avg_load_rate": 0.2917,
+      "errors": 0
+    }
+  ]
+}

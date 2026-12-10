@@ -1,0 +1,42 @@
+{
+  "scheme": "D_pred_driven_dynamic_dispatch",
+  "model_version": "D.round2",
+  "test_dir": "data",
+  "out_dir": "C:\\Users\\zhang\\Desktop\\F2_拼一车省一程_资料包\\results\\recovery_183121",
+  "history_dir": null,
+  "mode": "official",
+  "deltas": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180
+  ],
+  "params": {
+    "window_min": 20,
+    "wait_free_min": 60,
+    "wait_fee_yuan": 20.0,
+    "wait_charge_min": 30,
+    "dock_out": 4,
+    "dock_in": 4,
+    "service_origin_min": 30,
+    "service_transit_min": 30,
+    "service_dest_min": 30,
+    "uncertainty_conf": 0.9,
+    "dock_risk_use_q90": 1,
+    "merge_qty_use_q10": 1
+  },
+  "grid_min": 20,
+  "pool_late_frac": 0.3333333333333333,
+  "oc_coef": 1.0,
+  "min_wait_boxes": 1,
+  "min_b_arrival_boxes": 1,
+  "forecaster": "seasonal_wd3_upstream",
+  "predictor_iface": "predict_boxes(A) + predict_available_at_arrival(B)",
+  "run_time": "2026-12-09 22:32:15.569142"
+}

@@ -1,0 +1,413 @@
+{
+  "results": [
+    {
+      "case_id": "R01-01",
+      "candidate_code_sha256": {
+        "run.py": "53172dde0bce6f755e502b4f9b678f12c3b72ee81aaf9a1c62bf93051e281029",
+        "dispatch/online_schedule.py": "284c081dd01e735f617fa22409bf9ebf3d4b023504321c5ddd69ec01d96d01cb",
+        "dispatch/rolling_match.py": "f1d7b2d3dfcaffee6da52983f3f6190852e3016074a3cde7dba46ca7d8cb898b",
+        "dispatch/params_loader.py": "073e9da2768e344ec66c0741da26bc6c3286b8b47804a544c6622e97630a3cba",
+        "decision/online.py": "e8e841628a027cd05b99228ca2fe5f2c9bec7eed50e7449d89a8d5cdfce7f6bb",
+        "forecaster.py": "0188b1f25511ac9bb7c02a6eeb16549b4dd4f3159bfaeb5f329ec226fdd38766",
+        "tools/f2common.py": "c37749563a2b9038386926eee2e4a6ddf7ba9b5e3af071625843e81e5bb314e8",
+        "decision/rules.py": "71bce34957f2dea20ccbf1e2e454a62bdd7bd102dcdc6c526aa39e248e2f7570"
+      },
+      "module_path": "C:\\Users\\zhang\\Desktop\\F2_拼一车省一程_资料包",
+      "execution_kind": "unit",
+      "substitutions": [],
+      "expected": "19分及之前两版本已承诺动作一致",
+      "actual": {
+        "full": [
+          [
+            40,
+            40,
+            "拼车",
+            1,
+            2,
+            400,
+            320
+          ]
+        ],
+        "prefix": [
+          [
+            40,
+            40,
+            "拼车",
+            1,
+            2,
+            400,
+            320
+          ]
+        ],
+        "prefix_le19": [
+          [],
+          []
+        ]
+      },
+      "assertions": {
+        "prefix_equal": true,
+        "no_retro_depart": true
+      },
+      "status": "pass"
+    },
+    {
+      "case_id": "R01-02",
+      "candidate_code_sha256": {
+        "run.py": "53172dde0bce6f755e502b4f9b678f12c3b72ee81aaf9a1c62bf93051e281029",
+        "dispatch/online_schedule.py": "284c081dd01e735f617fa22409bf9ebf3d4b023504321c5ddd69ec01d96d01cb",
+        "dispatch/rolling_match.py": "f1d7b2d3dfcaffee6da52983f3f6190852e3016074a3cde7dba46ca7d8cb898b",
+        "dispatch/params_loader.py": "073e9da2768e344ec66c0741da26bc6c3286b8b47804a544c6622e97630a3cba",
+        "decision/online.py": "e8e841628a027cd05b99228ca2fe5f2c9bec7eed50e7449d89a8d5cdfce7f6bb",
+        "forecaster.py": "0188b1f25511ac9bb7c02a6eeb16549b4dd4f3159bfaeb5f329ec226fdd38766",
+        "tools/f2common.py": "c37749563a2b9038386926eee2e4a6ddf7ba9b5e3af071625843e81e5bb314e8",
+        "decision/rules.py": "71bce34957f2dea20ccbf1e2e454a62bdd7bd102dcdc6c526aa39e248e2f7570"
+      },
+      "module_path": "C:\\Users\\zhang\\Desktop\\F2_拼一车省一程_资料包",
+      "execution_kind": "unit",
+      "substitutions": [],
+      "expected": "39分及之前决策一致；未来满载不改变0分决策",
+      "actual": {
+        "no_future": [
+          [
+            40,
+            40,
+            "拼车",
+            1,
+            2,
+            600,
+            120
+          ]
+        ],
+        "with_future": [
+          [
+            40,
+            40,
+            "拼车",
+            1,
+            2,
+            600,
+            120
+          ],
+          [
+            110,
+            110,
+            "直发",
+            1,
+            null,
+            700,
+            20
+          ]
+        ]
+      },
+      "assertions": {
+        "prefix_equal": true,
+        "t0_merge_same": true
+      },
+      "status": "pass"
+    },
+    {
+      "case_id": "R01-03",
+      "candidate_code_sha256": {
+        "run.py": "53172dde0bce6f755e502b4f9b678f12c3b72ee81aaf9a1c62bf93051e281029",
+        "dispatch/online_schedule.py": "284c081dd01e735f617fa22409bf9ebf3d4b023504321c5ddd69ec01d96d01cb",
+        "dispatch/rolling_match.py": "f1d7b2d3dfcaffee6da52983f3f6190852e3016074a3cde7dba46ca7d8cb898b",
+        "dispatch/params_loader.py": "073e9da2768e344ec66c0741da26bc6c3286b8b47804a544c6622e97630a3cba",
+        "decision/online.py": "e8e841628a027cd05b99228ca2fe5f2c9bec7eed50e7449d89a8d5cdfce7f6bb",
+        "forecaster.py": "0188b1f25511ac9bb7c02a6eeb16549b4dd4f3159bfaeb5f329ec226fdd38766",
+        "tools/f2common.py": "c37749563a2b9038386926eee2e4a6ddf7ba9b5e3af071625843e81e5bb314e8",
+        "decision/rules.py": "71bce34957f2dea20ccbf1e2e454a62bdd7bd102dcdc6c526aa39e248e2f7570"
+      },
+      "module_path": "C:\\Users\\zhang\\Desktop\\F2_拼一车省一程_资料包",
+      "execution_kind": "unit",
+      "substitutions": [],
+      "expected": "数学窗[90,90]与决策100无交集→拒绝，不倒填90",
+      "actual": {
+        "math_window": [
+          90,
+          90
+        ],
+        "intersect": null
+      },
+      "assertions": {
+        "rejected": true
+      },
+      "status": "pass"
+    },
+    {
+      "case_id": "R01-07",
+      "candidate_code_sha256": {
+        "run.py": "53172dde0bce6f755e502b4f9b678f12c3b72ee81aaf9a1c62bf93051e281029",
+        "dispatch/online_schedule.py": "284c081dd01e735f617fa22409bf9ebf3d4b023504321c5ddd69ec01d96d01cb",
+        "dispatch/rolling_match.py": "f1d7b2d3dfcaffee6da52983f3f6190852e3016074a3cde7dba46ca7d8cb898b",
+        "dispatch/params_loader.py": "073e9da2768e344ec66c0741da26bc6c3286b8b47804a544c6622e97630a3cba",
+        "decision/online.py": "e8e841628a027cd05b99228ca2fe5f2c9bec7eed50e7449d89a8d5cdfce7f6bb",
+        "forecaster.py": "0188b1f25511ac9bb7c02a6eeb16549b4dd4f3159bfaeb5f329ec226fdd38766",
+        "tools/f2common.py": "c37749563a2b9038386926eee2e4a6ddf7ba9b5e3af071625843e81e5bb314e8",
+        "decision/rules.py": "71bce34957f2dea20ccbf1e2e454a62bdd7bd102dcdc6c526aa39e248e2f7570"
+      },
+      "module_path": "C:\\Users\\zhang\\Desktop\\F2_拼一车省一程_资料包",
+      "execution_kind": "unit",
+      "substitutions": [],
+      "expected": "存在净节省为正的真实拼车，改变路线/装载",
+      "actual": {
+        "actions": [
+          [
+            40,
+            40,
+            "拼车",
+            1,
+            2,
+            350,
+            370
+          ]
+        ]
+      },
+      "assertions": {
+        "has_merge": true
+      },
+      "status": "pass"
+    },
+    {
+      "case_id": "R02-01",
+      "candidate_code_sha256": {
+        "run.py": "53172dde0bce6f755e502b4f9b678f12c3b72ee81aaf9a1c62bf93051e281029",
+        "dispatch/online_schedule.py": "284c081dd01e735f617fa22409bf9ebf3d4b023504321c5ddd69ec01d96d01cb",
+        "dispatch/rolling_match.py": "f1d7b2d3dfcaffee6da52983f3f6190852e3016074a3cde7dba46ca7d8cb898b",
+        "dispatch/params_loader.py": "073e9da2768e344ec66c0741da26bc6c3286b8b47804a544c6622e97630a3cba",
+        "decision/online.py": "e8e841628a027cd05b99228ca2fe5f2c9bec7eed50e7449d89a8d5cdfce7f6bb",
+        "forecaster.py": "0188b1f25511ac9bb7c02a6eeb16549b4dd4f3159bfaeb5f329ec226fdd38766",
+        "tools/f2common.py": "c37749563a2b9038386926eee2e4a6ddf7ba9b5e3af071625843e81e5bb314e8",
+        "decision/rules.py": "71bce34957f2dea20ccbf1e2e454a62bdd7bd102dcdc6c526aa39e248e2f7570"
+      },
+      "module_path": "C:\\Users\\zhang\\Desktop\\F2_拼一车省一程_资料包",
+      "execution_kind": "unit",
+      "substitutions": [],
+      "expected": "800箱不生成800单车；全部有去向；不超720",
+      "actual": {
+        "actions": [
+          [
+            60,
+            60,
+            "直发",
+            1,
+            null,
+            400,
+            320
+          ],
+          [
+            60,
+            60,
+            "直发",
+            2,
+            null,
+            400,
+            320
+          ]
+        ],
+        "total_boxes": 800
+      },
+      "assertions": {
+        "no_overcap": true,
+        "remain_nonneg": true,
+        "conservation": true
+      },
+      "status": "pass"
+    },
+    {
+      "case_id": "R03",
+      "candidate_code_sha256": {
+        "run.py": "53172dde0bce6f755e502b4f9b678f12c3b72ee81aaf9a1c62bf93051e281029",
+        "dispatch/online_schedule.py": "284c081dd01e735f617fa22409bf9ebf3d4b023504321c5ddd69ec01d96d01cb",
+        "dispatch/rolling_match.py": "f1d7b2d3dfcaffee6da52983f3f6190852e3016074a3cde7dba46ca7d8cb898b",
+        "dispatch/params_loader.py": "073e9da2768e344ec66c0741da26bc6c3286b8b47804a544c6622e97630a3cba",
+        "decision/online.py": "e8e841628a027cd05b99228ca2fe5f2c9bec7eed50e7449d89a8d5cdfce7f6bb",
+        "forecaster.py": "0188b1f25511ac9bb7c02a6eeb16549b4dd4f3159bfaeb5f329ec226fdd38766",
+        "tools/f2common.py": "c37749563a2b9038386926eee2e4a6ddf7ba9b5e3af071625843e81e5bb314e8",
+        "decision/rules.py": "71bce34957f2dea20ccbf1e2e454a62bdd7bd102dcdc6c526aa39e248e2f7570"
+      },
+      "module_path": "C:\\Users\\zhang\\Desktop\\F2_拼一车省一程_资料包",
+      "execution_kind": "unit",
+      "substitutions": [],
+      "expected": "未来预测拒绝/最新可用/错窗不复用",
+      "actual": {
+        "future": null,
+        "ok": 100.0,
+        "wrong_window": null,
+        "latest": 80.0
+      },
+      "assertions": {
+        "future_rejected": true,
+        "ok_ok": true,
+        "wrong_rejected": true,
+        "latest_ok": true
+      },
+      "status": "pass"
+    },
+    {
+      "case_id": "R03-01",
+      "candidate_code_sha256": {
+        "run.py": "53172dde0bce6f755e502b4f9b678f12c3b72ee81aaf9a1c62bf93051e281029",
+        "dispatch/online_schedule.py": "284c081dd01e735f617fa22409bf9ebf3d4b023504321c5ddd69ec01d96d01cb",
+        "dispatch/rolling_match.py": "f1d7b2d3dfcaffee6da52983f3f6190852e3016074a3cde7dba46ca7d8cb898b",
+        "dispatch/params_loader.py": "073e9da2768e344ec66c0741da26bc6c3286b8b47804a544c6622e97630a3cba",
+        "decision/online.py": "e8e841628a027cd05b99228ca2fe5f2c9bec7eed50e7449d89a8d5cdfce7f6bb",
+        "forecaster.py": "0188b1f25511ac9bb7c02a6eeb16549b4dd4f3159bfaeb5f329ec226fdd38766",
+        "tools/f2common.py": "c37749563a2b9038386926eee2e4a6ddf7ba9b5e3af071625843e81e5bb314e8",
+        "decision/rules.py": "71bce34957f2dea20ccbf1e2e454a62bdd7bd102dcdc6c526aa39e248e2f7570"
+      },
+      "module_path": "C:\\Users\\zhang\\Desktop\\F2_拼一车省一程_资料包",
+      "execution_kind": "unit",
+      "substitutions": [],
+      "expected": "int/字符串/Timestamp 三种时间归一等价",
+      "actual": {
+        "outs": [
+          {
+            "(2, 9, 'repl')": [
+              [
+                0,
+                0,
+                10,
+                100.0,
+                200.0,
+                300.0
+              ]
+            ]
+          },
+          {
+            "(2, 9, 'repl')": [
+              [
+                0,
+                0,
+                10,
+                100.0,
+                200.0,
+                300.0
+              ]
+            ]
+          },
+          {
+            "(2, 9, 'repl')": [
+              [
+                0,
+                0,
+                10,
+                100.0,
+                200.0,
+                300.0
+              ]
+            ]
+          }
+        ]
+      },
+      "assertions": {
+        "all_equal": true
+      },
+      "status": "pass"
+    },
+    {
+      "case_id": "R04-01",
+      "candidate_code_sha256": {
+        "run.py": "53172dde0bce6f755e502b4f9b678f12c3b72ee81aaf9a1c62bf93051e281029",
+        "dispatch/online_schedule.py": "284c081dd01e735f617fa22409bf9ebf3d4b023504321c5ddd69ec01d96d01cb",
+        "dispatch/rolling_match.py": "f1d7b2d3dfcaffee6da52983f3f6190852e3016074a3cde7dba46ca7d8cb898b",
+        "dispatch/params_loader.py": "073e9da2768e344ec66c0741da26bc6c3286b8b47804a544c6622e97630a3cba",
+        "decision/online.py": "e8e841628a027cd05b99228ca2fe5f2c9bec7eed50e7449d89a8d5cdfce7f6bb",
+        "forecaster.py": "0188b1f25511ac9bb7c02a6eeb16549b4dd4f3159bfaeb5f329ec226fdd38766",
+        "tools/f2common.py": "c37749563a2b9038386926eee2e4a6ddf7ba9b5e3af071625843e81e5bb314e8",
+        "decision/rules.py": "71bce34957f2dea20ccbf1e2e454a62bdd7bd102dcdc6c526aa39e248e2f7570"
+      },
+      "module_path": "C:\\Users\\zhang\\Desktop\\F2_拼一车省一程_资料包",
+      "execution_kind": "native_integration",
+      "substitutions": [],
+      "expected": "追加未来末端不改变请求窗[1500,1560)，400/400一致",
+      "actual": {
+        "pairs": [
+          [
+            400,
+            400
+          ],
+          [
+            400,
+            400
+          ]
+        ]
+      },
+      "assertions": {
+        "no_fork": true
+      },
+      "status": "pass"
+    },
+    {
+      "case_id": "R05-01",
+      "candidate_code_sha256": {
+        "run.py": "53172dde0bce6f755e502b4f9b678f12c3b72ee81aaf9a1c62bf93051e281029",
+        "dispatch/online_schedule.py": "284c081dd01e735f617fa22409bf9ebf3d4b023504321c5ddd69ec01d96d01cb",
+        "dispatch/rolling_match.py": "f1d7b2d3dfcaffee6da52983f3f6190852e3016074a3cde7dba46ca7d8cb898b",
+        "dispatch/params_loader.py": "073e9da2768e344ec66c0741da26bc6c3286b8b47804a544c6622e97630a3cba",
+        "decision/online.py": "e8e841628a027cd05b99228ca2fe5f2c9bec7eed50e7449d89a8d5cdfce7f6bb",
+        "forecaster.py": "0188b1f25511ac9bb7c02a6eeb16549b4dd4f3159bfaeb5f329ec226fdd38766",
+        "tools/f2common.py": "c37749563a2b9038386926eee2e4a6ddf7ba9b5e3af071625843e81e5bb314e8",
+        "decision/rules.py": "71bce34957f2dea20ccbf1e2e454a62bdd7bd102dcdc6c526aa39e248e2f7570"
+      },
+      "module_path": "C:\\Users\\zhang\\Desktop\\F2_拼一车省一程_资料包",
+      "execution_kind": "unit",
+      "substitutions": [
+        "Engine.save/flush_forecast=no-op (仅隔离I/O)"
+      ],
+      "expected": "cap720单次721→至少一车720，余1箱，守恒，无超载",
+      "actual": {
+        "decision": "直发",
+        "tasks": [
+          [
+            720,
+            1
+          ]
+        ],
+        "remain": 1,
+        "returned_ids": [
+          "T0002"
+        ]
+      },
+      "assertions": {
+        "no_overcap": true,
+        "has_full": true,
+        "conservation": true
+      },
+      "status": "pass"
+    },
+    {
+      "case_id": "R05-07",
+      "candidate_code_sha256": {
+        "run.py": "53172dde0bce6f755e502b4f9b678f12c3b72ee81aaf9a1c62bf93051e281029",
+        "dispatch/online_schedule.py": "284c081dd01e735f617fa22409bf9ebf3d4b023504321c5ddd69ec01d96d01cb",
+        "dispatch/rolling_match.py": "f1d7b2d3dfcaffee6da52983f3f6190852e3016074a3cde7dba46ca7d8cb898b",
+        "dispatch/params_loader.py": "073e9da2768e344ec66c0741da26bc6c3286b8b47804a544c6622e97630a3cba",
+        "decision/online.py": "e8e841628a027cd05b99228ca2fe5f2c9bec7eed50e7449d89a8d5cdfce7f6bb",
+        "forecaster.py": "0188b1f25511ac9bb7c02a6eeb16549b4dd4f3159bfaeb5f329ec226fdd38766",
+        "tools/f2common.py": "c37749563a2b9038386926eee2e4a6ddf7ba9b5e3af071625843e81e5bb314e8",
+        "decision/rules.py": "71bce34957f2dea20ccbf1e2e454a62bdd7bd102dcdc6c526aa39e248e2f7570"
+      },
+      "module_path": "C:\\Users\\zhang\\Desktop\\F2_拼一车省一程_资料包",
+      "execution_kind": "unit",
+      "substitutions": [
+        "Engine.save/flush_forecast=no-op"
+      ],
+      "expected": "构造cap+1错误loads→拒绝，不写任务不扣池",
+      "actual": {
+        "rejected": true,
+        "tasks": 0,
+        "pool": 0
+      },
+      "assertions": {
+        "rejected": true,
+        "no_task": true,
+        "no_deduct": true
+      },
+      "status": "pass"
+    }
+  ],
+  "summary": {
+    "total": 10,
+    "passed": 10
+  }
+}

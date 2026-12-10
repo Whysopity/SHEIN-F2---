@@ -1,0 +1,10 @@
+file,delta_t,scheme,passed,total_cost,trips,tail_trips,avg_load_rate,errors
+alloc_pool_dt020.csv,20,pool,True,64750874.0,258133,244628,0.2825,0
+alloc_pool_dt040.csv,40,pool,True,40073295.0,161598,135534,0.4512,0
+alloc_pool_dt060.csv,60,pool,True,30825158.0,126113,90218,0.5782,0
+alloc_pool_dt080.csv,80,pool,True,26128677.0,108328,65005,0.6731,0
+alloc_pool_dt100.csv,100,pool,True,23379749.0,97906,48816,0.7448,0
+alloc_pool_dt120.csv,120,pool,True,21623533.0,91214,37666,0.7994,0
+alloc_pool_dt140.csv,140,pool,True,20472338.0,86927,29889,0.8388,0
+alloc_pool_dt160.csv,160,pool,True,19666834.0,83847,23991,0.8696,0
+alloc_pool_dt180.csv,180,pool,True,19082460.0,81640,19514,0.8931,0

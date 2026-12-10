@@ -1,0 +1,216 @@
+{
+  "scheme": "D_pred",
+  "run_time": "2026-12-09 23:28:05.328053",
+  "all_passed": true,
+  "files": [
+    {
+      "file": "alloc_pool_dt020.csv",
+      "delta_t": 20,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 64750874.0,
+      "trips": 258133,
+      "tail_trips": 244628,
+      "avg_load_rate": 0.2825,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt040.csv",
+      "delta_t": 40,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 40073295.0,
+      "trips": 161598,
+      "tail_trips": 135534,
+      "avg_load_rate": 0.4512,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt060.csv",
+      "delta_t": 60,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 30825158.0,
+      "trips": 126113,
+      "tail_trips": 90218,
+      "avg_load_rate": 0.5782,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt080.csv",
+      "delta_t": 80,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 26128677.0,
+      "trips": 108328,
+      "tail_trips": 65005,
+      "avg_load_rate": 0.6731,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt100.csv",
+      "delta_t": 100,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 23379749.0,
+      "trips": 97906,
+      "tail_trips": 48816,
+      "avg_load_rate": 0.7448,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt120.csv",
+      "delta_t": 120,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 21623533.0,
+      "trips": 91214,
+      "tail_trips": 37666,
+      "avg_load_rate": 0.7994,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt140.csv",
+      "delta_t": 140,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 20472338.0,
+      "trips": 86927,
+      "tail_trips": 29889,
+      "avg_load_rate": 0.8388,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt160.csv",
+      "delta_t": 160,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 19666834.0,
+      "trips": 83847,
+      "tail_trips": 23991,
+      "avg_load_rate": 0.8696,
+      "errors": 0
+    },
+    {
+      "file": "alloc_pool_dt180.csv",
+      "delta_t": 180,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 19082460.0,
+      "trips": 81640,
+      "tail_trips": 19514,
+      "avg_load_rate": 0.8931,
+      "errors": 0
+    }
+  ],
+  "no_pred_files": [
+    {
+      "file": "alloc_pool_dt020.csv",
+      "delta_t": 20,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 64726495.0,
+      "trips": 258039,
+      "tail_trips": 244534,
+      "avg_load_rate": 0.2826,
+      "errors": 0,
+      "cost_matches": true
+    },
+    {
+      "file": "alloc_pool_dt040.csv",
+      "delta_t": 40,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 39965400.0,
+      "trips": 161147,
+      "tail_trips": 135084,
+      "avg_load_rate": 0.4525,
+      "errors": 0,
+      "cost_matches": true
+    },
+    {
+      "file": "alloc_pool_dt060.csv",
+      "delta_t": 60,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 30681063.0,
+      "trips": 125518,
+      "tail_trips": 89619,
+      "avg_load_rate": 0.5809,
+      "errors": 0,
+      "cost_matches": true
+    },
+    {
+      "file": "alloc_pool_dt080.csv",
+      "delta_t": 80,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 25980764.0,
+      "trips": 107698,
+      "tail_trips": 64379,
+      "avg_load_rate": 0.677,
+      "errors": 0,
+      "cost_matches": true
+    },
+    {
+      "file": "alloc_pool_dt100.csv",
+      "delta_t": 100,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 23238272.0,
+      "trips": 97309,
+      "tail_trips": 48212,
+      "avg_load_rate": 0.7493,
+      "errors": 0,
+      "cost_matches": true
+    },
+    {
+      "file": "alloc_pool_dt120.csv",
+      "delta_t": 120,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 21486103.0,
+      "trips": 90638,
+      "tail_trips": 37060,
+      "avg_load_rate": 0.8045,
+      "errors": 0,
+      "cost_matches": true
+    },
+    {
+      "file": "alloc_pool_dt140.csv",
+      "delta_t": 140,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 20348660.0,
+      "trips": 86401,
+      "tail_trips": 29324,
+      "avg_load_rate": 0.8439,
+      "errors": 0,
+      "cost_matches": true
+    },
+    {
+      "file": "alloc_pool_dt160.csv",
+      "delta_t": 160,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 19550661.0,
+      "trips": 83371,
+      "tail_trips": 23481,
+      "avg_load_rate": 0.8746,
+      "errors": 0,
+      "cost_matches": true
+    },
+    {
+      "file": "alloc_pool_dt180.csv",
+      "delta_t": 180,
+      "scheme": "pool",
+      "passed": true,
+      "total_cost": 18975314.0,
+      "trips": 81203,
+      "tail_trips": 19030,
+      "avg_load_rate": 0.898,
+      "errors": 0,
+      "cost_matches": true
+    }
+  ]
+}

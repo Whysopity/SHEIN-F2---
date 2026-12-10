@@ -1,0 +1,6 @@
+WMAPE=0.234611
+MAE=122.93
+RMSE=258.54
+valid=28837814
+unknown=270
+coverage=0.999991
